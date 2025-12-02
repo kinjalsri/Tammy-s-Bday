@@ -1,0 +1,221 @@
+body {
+    background-image: url('assets/images/bg1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+
+}
+
+.menu-item {
+    text-decoration: none;
+    color: black;
+}
+
+.menu {
+    list-style-image: url('assets/images/stars_bullet-removebg-preview.png');
+    padding-left: 10vw;
+}
+
+.menu-item h2 {
+    font-family: Italianno, cursive;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.year16 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 500px;
+
+}
+
+
+.heading-area {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 10vw;
+}
+
+.heading-area img {
+    height: 260px;
+    width: 400px;
+
+}
+
+.heading-area h3 {
+    font-family: Italianno, cursive;
+    font-size: 4rem;
+    text-wrap: wrap;
+}
+
+.section-content {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.section-content img {
+    height: 300px;
+    width: 300px;
+
+}
+
+
+
+.section-content p {
+    font-family: Italianno, cursive;
+    font-size: 2rem;
+    text-wrap: wrap;
+    max-width: 350px;
+}
+
+.year17 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 500px;
+}
+
+.heading-area-left {
+    display: flex;
+    justify-content: flex-start;
+    padding-right: 10vw;
+}
+
+.heading-area-left img {
+    height: 260px;
+    width: 400px;
+
+}
+
+.heading-area-left h3 {
+    font-family: Italianno, cursive;
+    font-size: 4rem;
+    text-wrap: wrap;
+}
+
+.section-content-left {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.section-content-left img {
+    height: 300px;
+    width: 300px;
+
+}
+
+
+
+.section-content-left p {
+    font-family: Italianno, cursive;
+    font-size: 2rem;
+    text-wrap: wrap;
+    max-width: 350px;
+    padding-left: 20px;
+}
+
+.heading-area-letter {
+    display: flex;
+    margin-top: 80px;
+    margin-left: 0px;
+    padding-left: 0px;
+
+
+}
+
+.heading-area-letter img {
+    height: 500px;
+    max-width: 900px;
+    text-align: center;
+    margin: auto;
+
+}
+
+.letter-content {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+
+
+.main-letter {
+    font-family: Italianno, cursive;
+    font-size: 1.7rem;
+
+}
+
+.polaroid {
+    margin: 20px;
+    width: 500px;
+}
+
+.cd {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin: 40px;
+    padding: 40px;
+
+}
+
+.cd button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.cd button img {
+    height: 150px;
+    width: 150px;
+}
+
+.cd-img {
+    width: 150px;
+    transition: transform 0.3s ease;
+}
+
+.spin {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+footer {
+    text-align: center;
+
+
+}
+
+footer img {
+    height: 200px;
+    width: 200px;
+}
+
+footer p {
+    font-family: Italianno, cursive;
+    font-size: 2rem;
+}
